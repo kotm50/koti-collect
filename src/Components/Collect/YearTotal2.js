@@ -1067,6 +1067,7 @@ function YearTotal2() {
             <option value="2024">2024년</option>
             <option value="2025">2025년</option>
             <option value="2026">2026년</option>
+            <option value="2027">2027년</option>
           </select>
           {totalList.length > 0 && (
             <button
